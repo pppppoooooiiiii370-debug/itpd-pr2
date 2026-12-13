@@ -125,7 +125,7 @@ def main():
     try:
         while True:
             print(MENU)
-            choice = input("Выберите пункт меню: ").strip()
+            choice = input("Введите номер пункта из меню: ").strip()
             if choice == "0":
                 print("До свидания!")
                 break

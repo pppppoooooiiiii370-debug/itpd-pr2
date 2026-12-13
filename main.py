@@ -62,7 +62,7 @@ def read_number(prompt):
         try:
             return parse_number(input(prompt))
         except ValueError:
-            print("Ошибка: введите корректное число (например, 5 или 3.14).")
+            print("Ошибка ввода! Пожалуйста, введите число (например, 5 или 3.14).")
 
 
 def read_numbers_list(prompt):

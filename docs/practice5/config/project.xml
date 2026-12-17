@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <name>Учебная программа-калькулятор</name>
+  <version>1.0</version>
+  <developer>Шохин Кодиров</developer>
+  <features>
+    <feature>сложение</feature>
+    <feature>вычитание</feature>
+    <feature>умножение</feature>
+    <feature>деление</feature>
+    <feature>среднее арифметическое</feature>
+  </features>
+  <debug>false</debug>
+</project>

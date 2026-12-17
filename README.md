@@ -24,3 +24,13 @@
 ```bash
 git clone https://github.com/pppppooooiiii370-debug/itpd-pr2.git
 cd itpd-pr2
+
+## Безопасность
+
+- Секреты хранятся в `.env` (не коммитится), пример — `.env.example`.
+- Зависимости проверяются `pip-audit`; requests обновлён до 2.33.0.
+- SQL-запросы параметризованы (см. `sql_demo.py`).
+- Пользовательский ввод в HTML выводится через `textContent` (`security-demo.html`).
+- Демонстрация Base64/SHA-256 — в `crypto_demo.py`.
+- Персональные данные минимизируются и обезличиваются.
+- Не публиковать: реальные пароли, токены, приватные SSH-ключи, ПД.
